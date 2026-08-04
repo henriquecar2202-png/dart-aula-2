@@ -1,0 +1,19 @@
+void main() {
+   String nome = "Camiseta ADS";
+    int quantidade = 3;
+  double preco = 49.90;
+    var disponivel = true;
+    const imposto = 5.0;
+  double resultado = (quantidade *
+preco) * (1 + imposto/100);
+  
+   
+
+  print("produto: $nome");
+  print("Quantidade: $quantidade");
+  print("preco: $preco");
+  print("imposto $imposto");
+  print("disponivel: $disponivel");
+  print("resultado $resultado");
+    
+}
